@@ -175,13 +175,29 @@ Open_To:
   - AI/ML Projects
   - Software Engineering Roles
 
-Connect
-<div align="center"><a href="mailto:devansh130706@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a><a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
-<img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a><a href="https://github.com/Devansh23-maker">
-<img src="https://img.shields.io/badge/GitHub-Open%20Source-181717?style=for-the-badge&logo=github"/>
-</a></div><div align="center">"Engineering intelligent systems today to create meaningful impact tomorrow."
+# Connect
+
+<div align="center">
+
+<a href="mailto:devansh130706@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
+  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://github.com/Devansh23-maker">
+  <img src="https://img.shields.io/badge/GitHub-Open%20Source-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+*"Engineering intelligent systems today to create meaningful impact tomorrow."*
+
 </div>
 
