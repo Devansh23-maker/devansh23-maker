@@ -175,6 +175,10 @@ Open_To:
   - AI/ML Projects
   - Software Engineering Roles
 
+```
+
+---
+
 # Connect
 
 <div align="center">
@@ -195,6 +199,11 @@ Open_To:
 
 ---
 
+<div align="center">
+
+*"Engineering intelligent systems today to create meaningful impact tomorrow."*
+
+</div>
 <div align="center">
 
 *"Engineering intelligent systems today to create meaningful impact tomorrow."*
