@@ -204,9 +204,5 @@ Open_To:
 *"Engineering intelligent systems today to create meaningful impact tomorrow."*
 
 </div>
-<div align="center">
 
-*"Engineering intelligent systems today to create meaningful impact tomorrow."*
-
-</div>
 
