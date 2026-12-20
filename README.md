@@ -2,30 +2,19 @@
 
 [LinkedIn](https://www.linkedin.com/in/devansh-sharma-2913692a4) · [LeetCode](https://leetcode.com/u/DS_130706/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/devansh3cin) · [HackerRank](https://www.hackerrank.com/profile/devansh130706)
 
-I’m studying Computer Science & Engineering (IoT) at SKIT Jaipur and looking for **data science, analytics and ML internships**.
-
-In ThermoCast, I started with a simple question. Can a model beat a forecast that just repeats the last known temperature?
+I study Computer Science & Engineering (IoT) at **SKIT Jaipur**. I’m looking for internships in **data analytics, data science or machine learning**.
 
 ## Selected projects
 
 ### [ThermoCast](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction) · Forecasting London temperatures
 
-I compared forecasts for **1, 3 and 7 days ahead** across **3,650 historical dates per horizon**.
+Can a model beat a forecast that simply repeats the last observed temperature? I compared forecasts for **1, 3 and 7 days ahead** across **3,650 historical dates per horizon**.
 
-- At seven days, linear regression cut mean absolute error from **2.82 °C to 2.19 °C** against the repeat-last-temperature baseline. That’s **22.4% lower error**.
+- At seven days, linear regression cut mean absolute error from **2.82 °C to 2.19 °C** compared with that baseline. That’s **22.4% lower error**.
 - At one day, the same comparison was much closer at **1.44 °C vs 1.37 °C**. Adding a tiny Ridge penalty made virtually no difference.
 - These are historical experiments. The dashboard serves a separately evaluated Ridge model.
 
 [Dashboard](https://thermocast-v2.streamlit.app/) · [Results CSV](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/reports/v3.2/summary.csv) · [Research notes](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/docs/v3.2-report.md)
-
-### [IndiaPulse](https://github.com/Devansh23-maker/IndiaPulse-Project) · Do fuel prices move with inflation in India?
-
-I compared monthly changes in fuel prices and the consumer price index, then shifted fuel prices back three months to check for a delayed relationship.
-
-- The correlation was **0.024** in the same month and **−0.095** with a **3-month lag**. Both showed little linear association in this sample.
-- The **6-month moving averages** of the price levels looked much more closely related (**r = 0.741**). That comparison measures shared trends and tells us little about whether a fuel price jump predicts next month’s inflation.
-
-[View the analysis notebook](https://github.com/Devansh23-maker/IndiaPulse-Project/blob/main/New%20folder/IndiaPulse.ipynb)
 
 ### [ColdChain Monitor](https://github.com/Devansh23-maker/ColdChain-Monitor) · Refrigerated fleet monitoring
 
@@ -33,6 +22,16 @@ During my internship at **Yotuh Energy**, I worked on the frontend, MySQL databa
 
 - The dashboard tracks **3 signals** per vehicle — temperature, humidity and door status.
 - Our **8-table MySQL schema** links sensor readings, vehicle-specific limits and alerts. A fleet operator can trace a threshold violation back to a vehicle and its reading history.
+
+## Up next
+
+### MarketPulse · E-commerce analytics
+
+**Do customers give lower ratings when an order arrives late, even if the delay is only a day?**
+
+I’ve gathered **9 CSV files** from Olist’s Brazilian e-commerce dataset. I’ll use PostgreSQL and pandas to link orders, deliveries and reviews, checking that orders with multiple items count only once.
+
+The first Power BI dashboard will compare the share of **1–2 star reviews** for orders delivered on time, **1–3 days late** and **4+ days late**.
 
 ## Tools I use
 
