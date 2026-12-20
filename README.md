@@ -1,208 +1,68 @@
-# Devansh Sharma
+![Devansh Sharma · Data science and machine learning · ThermoCast historical seven-day forecast error](assets/profile-banner.svg)
 
-## Header Buttons
+[LinkedIn](https://www.linkedin.com/in/devansh-sharma-2913692a4) · [LeetCode](https://leetcode.com/u/DS_130706/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/devansh3cin) · [HackerRank](https://www.hackerrank.com/profile/devansh130706)
 
-### LinkedIn
+I study Computer Science & Engineering (IoT) at **SKIT Jaipur**. I’m looking for internships in **data analytics, data science or machine learning**.
 
-<a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+## ⭐ Featured projects
 
-### GitHub
+<table>
+<tr><td width="100%">
 
-<a href="https://github.com/Devansh23-maker">
-<img src="https://img.shields.io/badge/GitHub-Profile-5B21B6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+### 🌡️ [ThermoCast](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction) · Forecasting London temperatures
 
----
+Can a model beat a forecast that simply repeats the last observed temperature? I compared forecasts for **1, 3 and 7 days ahead** across **3,650 historical dates per horizon**.
 
-# About
+- At seven days, linear regression cut mean absolute error from **2.82 °C to 2.19 °C** compared with that baseline. That’s **22.4% lower error**.
+- At one day, the same comparison was much closer at **1.44 °C vs 1.37 °C**. Adding a tiny Ridge penalty made virtually no difference.
+- These are historical experiments. The dashboard serves a separately evaluated Ridge model.
+- **Stack** · Python · scikit-learn · FastAPI · Streamlit · Docker · pytest
 
-Software Engineering student pursuing **B.Tech in Computer Science & Engineering (IoT)** at **SKIT Jaipur**, with a strong passion for building scalable software systems, data-driven products, and AI-powered solutions.
+[Dashboard](https://thermocast-v2.streamlit.app/) · [Results CSV](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/reports/v3.2/summary.csv) · [Research notes](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/docs/v3.2-report.md)
 
-My core interests include **Software Engineering, Artificial Intelligence, Machine Learning, Data Analytics, Data Visualization, Cloud Computing, and Full Stack Development**.
+</td></tr>
+<tr><td>
 
-I enjoy solving real-world problems through clean architecture, efficient algorithms, and product-focused engineering practices. Currently strengthening my expertise in **Data Structures & Algorithms**, **Machine Learning**, and **Modern Web Development** while actively building projects and exploring open-source technologies.
+### ❄️ [ColdChain Monitor](https://github.com/Devansh23-maker/ColdChain-Monitor) · Refrigerated fleet monitoring
 
-### Open To
+During my internship at **Yotuh Energy**, I worked on the frontend, MySQL database and SQL reporting for a team project.
 
-* Software Engineering Internships
-* Data Analyst Internships
-* AI / ML Opportunities
-* Full Stack Development Projects
-* Open Source Contributions
-* Research Collaborations
+- The dashboard tracks **3 signals** per vehicle — temperature, humidity and door status.
+- Our **8-table MySQL schema** links sensor readings, vehicle-specific limits and alerts. A fleet operator can trace a threshold violation back to a vehicle and its reading history.
+- **Stack** · JavaScript · Node.js · Express · MySQL · ESP32
 
----
+</td></tr>
+<tr><td>
 
-# Experience
+### 📦 MarketPulse · E-commerce analytics (planned)
 
-## Data Analytics Virtual Experience Program
+**Do customers give lower ratings when an order arrives late, and how does the rating change with the length of the delay?**
 
-### Deloitte Australia (Forage)
+I’ve gathered **9 CSV files** from Olist’s Brazilian e-commerce dataset. I’ll use PostgreSQL and pandas to link orders, deliveries and reviews, checking that orders with multiple items count only once.
 
-**May 2025**
+The first Power BI dashboard will compare the share of **1–2 star reviews** for orders delivered on time, **1–3 days late** and **4+ days late**.
 
-Worked on real-world analytics and forensic technology use cases through Deloitte's professional simulation.
+**Planned stack** · PostgreSQL · Python · pandas · Power BI · DAX
 
-#### Scope of Work
+</td></tr>
+</table>
 
-* Built interactive business dashboards
-* Conducted data classification and analysis
-* Derived business insights from datasets
-* Created executive-level visual reports
-* Applied forensic technology concepts
+## 🛠️ Tools I use
 
-**Skills**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-32688A?style=flat-square&logo=mysql&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-28518A?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-AA510A?style=flat-square&logo=scikit-learn&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007E72?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B63840?style=flat-square&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1264AC?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-BA3D21?style=flat-square&logo=git&logoColor=white)
 
-`Tableau`
-`Excel`
-`Data Analytics`
-`Business Intelligence`
-`Visualization`
-`Problem Solving`
+I use Matplotlib and Seaborn for charts, pytest for testing and GitHub Actions for CI.
 
----
+## 🧩 Coding practice
 
-# Achievements
+[SQL practice](https://github.com/Devansh23-maker/sql-learning-journey) · [Python data libraries](https://github.com/Devansh23-maker/data-science-libraries) · [DSA in Python](https://github.com/Devansh23-maker/-100-Days-of-DSA-Challenge)
 
-| Recognition                                      | Details                                   |
-| ------------------------------------------------ | ----------------------------------------- |
-| Deloitte Australia Data Analytics Job Simulation | Completed Forage Virtual Experience       |
-| Infosys Springboard                              | Active Learning Skills Certification      |
-| Infosys Springboard                              | Business English Certification            |
-| Freedom with AI                                  | AI Course Completion                      |
-| Engineering Projects                             | Software Development & Analytics Projects |
+## 📊 GitHub analytics
 
----
-
-# Certifications
-
-## Infosys Springboard
-
-![](https://img.shields.io/badge/Active%20Learning%20Skills-Certified-6D28D9?style=for-the-badge)
-
-![](https://img.shields.io/badge/Business%20English-Certified-7C3AED?style=for-the-badge)
-
-## AI
-
-![](https://img.shields.io/badge/Freedom%20with%20AI-Certified-5B21B6?style=for-the-badge)
-
----
-
-# Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/u/DS_130706/">
-<img src="https://img.shields.io/badge/LeetCode-DS_130706-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/profile/devansh3cin">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/devansh130706">
-<img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-</a>
-
-</div>
-
----
-
-# GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Devansh23-maker&show_icons=true&theme=midnight-purple&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Devansh23-maker&theme=midnight-purple&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh23-maker&layout=compact&theme=midnight-purple&hide_border=true"/>
-
-</div>
-
----
-
-# GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Devansh23-maker&theme=algolia&no-frame=true&row=2&column=4"/>
-
-</div>
-
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devansh23-maker&theme=react-dark&hide_border=true"/>
-
-</div>
-
----
-
-# Contribution Snake
-
-> After creating the README, we can set up GitHub Actions to generate the snake animation automatically.
-
----
-
-# Current Focus
-
-```yaml
-Learning:
-  - Data Structures & Algorithms
-  - Machine Learning
-  - Data Science
-  - Cloud Computing
-
-Building:
-  - Analytics Projects
-  - AI Applications
-  - Full Stack Projects
-
-Exploring:
-  - Generative AI
-  - MLOps
-  - System Design
-
-Open_To:
-  - Internships
-  - Open Source
-  - AI/ML Projects
-  - Software Engineering Roles
-
-```
-
----
-
-# Connect
-
-<div align="center">
-
-<a href="mailto:devansh130706@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://github.com/Devansh23-maker">
-  <img src="https://img.shields.io/badge/GitHub-Open%20Source-181717?style=for-the-badge&logo=github"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Engineering intelligent systems today to create meaningful impact tomorrow."*
-
-</div>
-
-
+<p align="center">
+  <img width="480" src="https://github-readme-stats.vercel.app/api?username=Devansh23-maker&amp;show_icons=true&amp;theme=midnight-purple&amp;hide_border=true" alt="GitHub statistics"/>
+  <br/>
+  <img width="480" src="https://github-readme-streak-stats.herokuapp.com/?user=Devansh23-maker&amp;theme=midnight-purple&amp;hide_border=true" alt="Contribution streak"/>
+  <br/>
+  <img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh23-maker&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true" alt="Most used repository languages"/>
+</p>
