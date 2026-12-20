@@ -1,208 +1,107 @@
-# Devansh Sharma
-
-## Header Buttons
-
-### LinkedIn
-
-<a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-### GitHub
-
-<a href="https://github.com/Devansh23-maker">
-<img src="https://img.shields.io/badge/GitHub-Profile-5B21B6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
----
-
-# About
-
-Software Engineering student pursuing **B.Tech in Computer Science & Engineering (IoT)** at **SKIT Jaipur**, with a strong passion for building scalable software systems, data-driven products, and AI-powered solutions.
-
-My core interests include **Software Engineering, Artificial Intelligence, Machine Learning, Data Analytics, Data Visualization, Cloud Computing, and Full Stack Development**.
-
-I enjoy solving real-world problems through clean architecture, efficient algorithms, and product-focused engineering practices. Currently strengthening my expertise in **Data Structures & Algorithms**, **Machine Learning**, and **Modern Web Development** while actively building projects and exploring open-source technologies.
-
-### Open To
-
-* Software Engineering Internships
-* Data Analyst Internships
-* AI / ML Opportunities
-* Full Stack Development Projects
-* Open Source Contributions
-* Research Collaborations
-
----
-
-# Experience
-
-## Data Analytics Virtual Experience Program
-
-### Deloitte Australia (Forage)
-
-**May 2025**
-
-Worked on real-world analytics and forensic technology use cases through Deloitte's professional simulation.
-
-#### Scope of Work
-
-* Built interactive business dashboards
-* Conducted data classification and analysis
-* Derived business insights from datasets
-* Created executive-level visual reports
-* Applied forensic technology concepts
-
-**Skills**
-
-`Tableau`
-`Excel`
-`Data Analytics`
-`Business Intelligence`
-`Visualization`
-`Problem Solving`
-
----
-
-# Achievements
-
-| Recognition                                      | Details                                   |
-| ------------------------------------------------ | ----------------------------------------- |
-| Deloitte Australia Data Analytics Job Simulation | Completed Forage Virtual Experience       |
-| Infosys Springboard                              | Active Learning Skills Certification      |
-| Infosys Springboard                              | Business English Certification            |
-| Freedom with AI                                  | AI Course Completion                      |
-| Engineering Projects                             | Software Development & Analytics Projects |
-
----
-
-# Certifications
-
-## Infosys Springboard
-
-![](https://img.shields.io/badge/Active%20Learning%20Skills-Certified-6D28D9?style=for-the-badge)
-
-![](https://img.shields.io/badge/Business%20English-Certified-7C3AED?style=for-the-badge)
-
-## AI
-
-![](https://img.shields.io/badge/Freedom%20with%20AI-Certified-5B21B6?style=for-the-badge)
-
----
-
-# Coding Profiles
-
+<!-- Profile README -->
 <div align="center">
 
-<a href="https://leetcode.com/u/DS_130706/">
-<img src="https://img.shields.io/badge/LeetCode-DS_130706-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+<img src="assets/profile-banner.svg" alt="Devansh Sharma — Data Science, Machine Learning and Analytics" width="100%"/>
 
-<a href="https://www.geeksforgeeks.org/profile/devansh3cin">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/devansh130706">
-<img src="https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-</a>
+[LinkedIn](https://www.linkedin.com/in/devansh-sharma-2913692a4) · [LeetCode](https://leetcode.com/u/DS_130706/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/devansh3cin) · [HackerRank](https://www.hackerrank.com/profile/devansh130706)
 
 </div>
 
----
+## About me
 
-# GitHub Analytics
+I'm a B.Tech Computer Science & Engineering (IoT) student at SKIT Jaipur, focused on **Data Science, Data Analytics and applied Machine Learning**.
 
-<div align="center">
+I build projects that connect data preparation and analysis with reproducible model evaluation, visualization and usable applications. I'm especially interested in making technical results easy to understand and verify.
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Devansh23-maker&show_icons=true&theme=midnight-purple&hide_border=true"/>
+**Open to:** Data Science, Data Analytics and AI/ML internships.
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Devansh23-maker&theme=midnight-purple&hide_border=true"/>
+## Featured projects
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh23-maker&layout=compact&theme=midnight-purple&hide_border=true"/>
+### 01 · [ThermoCast V4.2](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction)
 
-</div>
+**Reproducible time-series forecasting & ML engineering**
 
----
+An end-to-end London temperature forecasting application with a locked historical benchmark, a Streamlit dashboard, FastAPI inference and a prospective research pipeline.
 
-# GitHub Trophies
+| Historical walk-forward MAE | Improvement over persistence | Automated tests |
+| :---: | :---: | :---: |
+| **1.3785 °C** | **4.08% lower MAE** | **110 passed** |
 
-<div align="center">
+- Compared models against persistence and seasonal baselines using chronological validation.
+- Built reproducible feature pipelines, evaluation reports, and API/dashboard interfaces.
+- Explored multi-horizon forecasting and regularization; added a separate prospective monitoring workflow.
 
-<img src="https://github-profile-trophy.vercel.app/?username=Devansh23-maker&theme=algolia&no-frame=true&row=2&column=4"/>
+`Python` `scikit-learn` `Pandas` `FastAPI` `Streamlit` `Docker` `pytest` `GitHub Actions`
 
-</div>
+[Repository](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction) · [Live dashboard](https://thermocast-v2.streamlit.app/) · [Architecture](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/docs/architecture.md) · [Evaluation protocol](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/docs/v4-protocol.md)
 
----
-
-# Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Devansh23-maker&theme=react-dark&hide_border=true"/>
-
-</div>
+*Results are historical, not verified live accuracy. Prospective performance remains unverified; the test count is from the repository's 20 Dec 2026 CI snapshot.*
 
 ---
 
-# Contribution Snake
+### 02 · [IndiaPulse](https://github.com/Devansh23-maker/IndiaPulse-Project)
 
-> After creating the README, we can set up GitHub Actions to generate the snake animation automatically.
+**Macroeconomic data science & exploratory analysis**
 
----
+An exploratory economic intelligence project that brings together Indian inflation, fuel prices, monetary policy, currency movement and market data.
 
-# Current Focus
+- Aligns different data sources to monthly time series.
+- Uses trend, lag and shock analysis to investigate economic stress.
+- Visualizes relationships between macroeconomic indicators without treating correlations as proof of causation.
 
-```yaml
-Learning:
-  - Data Structures & Algorithms
-  - Machine Learning
-  - Data Science
-  - Cloud Computing
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn`
 
-Building:
-  - Analytics Projects
-  - AI Applications
-  - Full Stack Projects
-
-Exploring:
-  - Generative AI
-  - MLOps
-  - System Design
-
-Open_To:
-  - Internships
-  - Open Source
-  - AI/ML Projects
-  - Software Engineering Roles
-
-```
+[Repository](https://github.com/Devansh23-maker/IndiaPulse-Project)
 
 ---
 
-# Connect
+### 03 · [ColdChain Monitor](https://github.com/Devansh23-maker/ColdChain-Monitor)
 
-<div align="center">
+**Industrial internship · IoT fleet monitoring & analytics**
 
-<a href="mailto:devansh130706@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+Collaborative project developed during an internship at Yotuh Energy Pvt. Ltd. The platform integrates sensor telemetry, threshold alerts, historical condition data and operational reporting.
 
-<a href="https://www.linkedin.com/in/devansh-sharma-2913692a4">
-  <img src="https://img.shields.io/badge/LinkedIn-Professional%20Network-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
+My contribution areas included frontend development, database work and SQL analytics.
 
-<a href="https://github.com/Devansh23-maker">
-  <img src="https://img.shields.io/badge/GitHub-Open%20Source-181717?style=for-the-badge&logo=github"/>
-</a>
+`JavaScript` `Node.js` `Express` `MySQL` `REST APIs`
 
-</div>
+[Project repository](https://github.com/Devansh23-maker/ColdChain-Monitor)
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Programming | `Python` · `SQL` · `C++` · `Java` |
+| Data analysis | `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` |
+| Machine learning | `scikit-learn` · Regression · Time-series validation · Model evaluation |
+| Data & BI | `MySQL` · `Tableau` · `Excel` |
+| Applications & engineering | `FastAPI` · `Streamlit` · `Docker` · `Git` · `GitHub Actions` · `pytest` |
+
+## Learning & practice
+
+- [SQL Learning Journey](https://github.com/Devansh23-maker/sql-learning-journey) — SQL queries, database fundamentals and interview practice.
+- [Data Science Libraries](https://github.com/Devansh23-maker/data-science-libraries) — hands-on Python library practice.
+- [AI/ML Learning Journey](https://github.com/Devansh23-maker/ai-ml-learning-journey) — notes and project-based learning.
+- [100 Days of DSA](https://github.com/Devansh23-maker/-100-Days-of-DSA-Challenge) — Python problem-solving practice.
+
+## Experience & learning milestones
+
+- **Yotuh Energy Pvt. Ltd. — Software Development Internship (2026):** collaborative fleet-monitoring and analytics project.
+- **Deloitte Australia Data Analytics Job Simulation (Forage, 2025):** completed a virtual analytics experience involving data analysis and visualization; not employment at Deloitte.
+- **Infosys Springboard:** Active Learning Skills and Business English certifications.
+
+## Currently exploring
+
+- More rigorous data science and ML experiments
+- Deep learning fundamentals and explainable model behavior
+- Reliable deployment and monitoring for ML applications
 
 ---
 
 <div align="center">
 
-*"Engineering intelligent systems today to create meaningful impact tomorrow."*
+**Build with data. Evaluate honestly. Communicate clearly.**
+
+[Connect on LinkedIn](https://www.linkedin.com/in/devansh-sharma-2913692a4)
 
 </div>
-
-
