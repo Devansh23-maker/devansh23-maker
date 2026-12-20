@@ -1,13 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="214" viewBox="0 0 960 214">
 <title>Devansh Sharma · Data science and machine learning</title>
 <rect width="960" height="214" rx="16" fill="#10191e"/>
+<path d="M552 29V185" stroke="#34474e"/>
 <g font-family="DejaVu Sans,Arial,sans-serif">
 <text x="38" y="53" fill="#7ae3bf" font-size="18" font-family="monospace">@Devansh23-maker</text>
 <text x="35" y="119" fill="#f6f8f9" font-size="54" font-weight="bold" letter-spacing="-2">Devansh Sharma</text>
 <text x="38" y="168" fill="#bdced6" font-size="23">Data science &amp; machine learning</text>
-<text x="612" y="46" font-size="16" fill="#bdced6">Forecast error · 7 days</text>
-<g font-size="16" fill="#ecf4f6"><text x="612" y="84">Persistence</text><text x="612" y="146">Linear regression</text></g>
+<text x="590" y="35" font-size="16" fill="#bdced6">ThermoCast · 7-day historical MAE</text>
+<g font-size="16" fill="#ecf4f6"><text x="590" y="84">Persistence</text><text x="590" y="146">Linear regression</text></g>
 <g text-anchor="end" font-size="17" fill="#ecf4f6"><text x="917" y="84">2.82 °C</text><text x="917" y="146">2.19 °C</text></g>
-<rect x="612" y="97" width="305" height="11" rx="3" fill="#8298a7"/><rect x="612" y="159" width="237" height="11" rx="3" fill="#7ae3bf"/>
-<text x="612" y="197" fill="#99acb8" font-size="14">ThermoCast · historical MAE</text>
+<rect x="590" y="97" width="327" height="11" rx="3" fill="#8298a7"/><rect x="590" y="159" width="254" height="11" rx="3" fill="#7ae3bf"/>
+<text x="590" y="197" fill="#7ae3bf" font-size="18" font-weight="bold">22.4% lower forecast error</text>
 </g></svg>
