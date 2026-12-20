@@ -66,9 +66,3 @@ I use Matplotlib and Seaborn for charts, pytest for testing and GitHub Actions f
   <br/>
   <img width="480" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devansh23-maker&amp;layout=compact&amp;theme=midnight-purple&amp;hide_border=true" alt="Most used repository languages"/>
 </p>
-
-### 📈 Contribution activity
-
-[![Daily contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=Devansh23-maker&theme=react-dark&hide_border=true)](https://github.com/Devansh23-maker?tab=overview)
-
-[View my GitHub contribution calendar](https://github.com/Devansh23-maker?tab=overview)
