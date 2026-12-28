@@ -31,7 +31,7 @@ Can a model beat a forecast that simply repeats the last observed temperature? I
 
 - At seven days, linear regression cut mean absolute error from **2.82 °C to 2.19 °C** compared with persistence — **22.4% lower error**.
 - The separately evaluated V2 Ridge model achieved **1.3785 °C MAE**, a **4.08% improvement** over persistence in historical walk-forward validation.
-- The V4.2 research pipeline separates prospective forecasts from historical evaluation; **110 automated tests passed** in the documented 20 Dec 2026 CI run.
+- Reproduced the historical forecasting workflow with Docker and GitHub Actions CI; **110 automated tests passed** in the documented 20 Dec 2026 CI run.
 - **Stack** · Python · scikit-learn · FastAPI · Streamlit · Docker · pytest · GitHub Actions
 
 [Dashboard](https://thermocast-v2.streamlit.app/) · [Historical results](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/reports/v3.2/summary.csv) · [Research notes](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/blob/main/docs/v3.2-report.md) · [CI](https://github.com/Devansh23-maker/ML_73-London-Temperature-Prediction/actions)
